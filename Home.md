@@ -4,6 +4,8 @@
 
 ![architecture](https://github.com/projekt-opal/converter/blob/master/doc/converter-architecture.png)
 
+The configuration of used queues (bindings) can be found in [converter-configuration](https://github.com/projekt-opal/converter-configuration).
+
 ## Configuration
 
 * The converter is configured by
