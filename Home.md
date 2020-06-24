@@ -14,6 +14,7 @@
 ## Starting locally
 
 * If you also run the [opaldata](https://github.com/projekt-opal/opaldata) component locally, both components want to use the **Elasticsearch port 9200**. To handle this, change that port in docker-compose.yml.
+* Comments on the configuration can be found in [Issue 12](https://github.com/projekt-opal/converter/issues/12#issuecomment-648720629).
 
 ## Reading data
 
